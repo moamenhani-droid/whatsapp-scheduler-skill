@@ -1,0 +1,13 @@
+node_modules/
+web/node_modules/
+web/dist/
+.env
+.wwebjs_auth/
+.wwebjs_cache/
+uploads/
+backups/
+data.db
+data.db-*
+*.log
+.DS_Store
+._*
